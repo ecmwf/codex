@@ -18,3 +18,4 @@ Decision records for changes and additions to the MARS language.
 | [MARS-006 Land Surface tile Data](./MARS-006-Land-Surface-Tile-Data.md) | Accepted |
 | [MARS-007 Timespan Keyword in post-MTG2](./MARS-007-Timespan-Absence.md) | Accepted |
 | [MARS-008 WMO Units](./MARS-008-WMO-Units.md) | Accepted |
+| [MARS-009 Configuration and Archive Resolution Keys for Climate DT Generation 3](./MARS-009-Climate-DT-Gen3-Model-Resolutions.md) | Proposed |
